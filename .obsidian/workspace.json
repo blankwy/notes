@@ -1,0 +1,414 @@
+{
+  "main": {
+    "id": "e485537ae8bf8e75",
+    "type": "split",
+    "children": [
+      {
+        "id": "bb96348a7ecf4962",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "c8f74c0d3b5ed8f5",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "README.md",
+                "mode": "preview",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "README"
+            }
+          },
+          {
+            "id": "c406a864504a5931",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "file:/home/binary/Projects/27gc/gcjy27vision_render/docs/USER_GUIDE.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "USER_GUIDE"
+            }
+          },
+          {
+            "id": "e9e3047a50b0aa6a",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "file:/home/binary/Projects/27gc/gcjy27vision_render/README.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "README"
+            }
+          },
+          {
+            "id": "54886f98d66e14bd",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "file:/home/binary/Projects/27gc/gcjy27vision_render/README.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "README"
+            }
+          },
+          {
+            "id": "d69adaebd3f2ceca",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "file:/home/binary/Projects/27gc/visiontest/README.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "README"
+            }
+          },
+          {
+            "id": "5435b3c37938f5ad",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "file:/home/binary/Projects/temptool/ble-serial-gui/README.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "README"
+            }
+          },
+          {
+            "id": "822ec3bb65f2a6bb",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "file:/home/binary/Projects/temptool/ble-serial-gui/README.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "README"
+            }
+          },
+          {
+            "id": "e66e81d5ea4434e8",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "file:/home/binary/Projects/temptool/ble-serial-gui/README.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "README"
+            }
+          },
+          {
+            "id": "27180646551545ee",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "file:/home/binary/Projects/temptool/ble-serial-gui/README.zh_CN.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "README.zh_CN"
+            }
+          },
+          {
+            "id": "4ff4a96ace7d6d42",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "file:/home/binary/Documents/Docs/wt102/frame.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "frame"
+            }
+          },
+          {
+            "id": "6091aeed95b096f0",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "file:/home/binary/Projects/27gc/wt102/docs/frame.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "frame"
+            }
+          },
+          {
+            "id": "2b6cd92b90679096",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "file:/home/binary/Projects/27gc/wt102/docs/refer.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "refer"
+            }
+          },
+          {
+            "id": "d20b6105a13d68a5",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "file:/home/binary/Projects/27gc/wt102/docs/size.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "size"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "103424b68fe8a24e",
+    "type": "split",
+    "children": [
+      {
+        "id": "a128c0b5353754c2",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "ea864fbd44f90361",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "24d08528820a06ea",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "e391ee936dd2e424",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "d6782ed071884c3e",
+    "type": "split",
+    "children": [
+      {
+        "id": "ed0dcd41790c5fa6",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "ce009c1735b0eb70",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Datasheets/canmvk230/kendryte/zh/quick_start.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "反向链接"
+            }
+          },
+          {
+            "id": "d37addb53671ec17",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "出链"
+            }
+          },
+          {
+            "id": "d5ad3724f3820eac",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "291d6e6b4b986d49",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
+            }
+          },
+          {
+            "id": "94586be2e9054107",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "大纲"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "obsidian-git:Open Git source control": false,
+      "remotely-save:Remotely Save": false,
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "bases:新建数据库": false
+    }
+  },
+  "active": "c8f74c0d3b5ed8f5",
+  "lastOpenFiles": [
+    "Datasheets",
+    "未命名.base",
+    "Datasheets/canmvk230/kendryte/zh/quick_start.md",
+    "file:/home/binary/Projects/27gc/wt102/docs/size.md",
+    "file:/home/binary/Projects/27gc/wt102/docs/frame.md",
+    "file:/home/binary/Projects/temptool/ble-serial-gui/README.md",
+    "file:/home/binary/Projects/temptool/ble-serial-gui/README.zh_CN.md",
+    "Datasheets/canmvk230/kendryte/README.md",
+    "file:/home/binary/Documents/Docs/k230/k230_canmv_docs/README.md",
+    "Datasheets/canmvk230/kendryte/zh/example/network/modules/ec200m.md",
+    "Datasheets/canmvk230/kendryte/zh/example/images/network/image-20240722172037608.png",
+    "Datasheets/canmvk230/kendryte/zh/example/images/network/image-20240722171950467.png",
+    "Datasheets/canmvk230/kendryte/zh/example/images/network/image-20240722170412175.png",
+    "Datasheets/canmvk230/kendryte/zh/example/images/network/image-20240722170233348.png",
+    "Datasheets/canmvk230/kendryte/zh/example/images/network/image-20240722165929097.png",
+    "Datasheets/canmvk230/kendryte/zh/example/images/network/image-20240722162513633.png",
+    "Datasheets/canmvk230/kendryte/zh/example/images/network/image-20240722162100719.png",
+    "Datasheets/canmvk230/kendryte/zh/example/images/network/image-20240722152102440.png",
+    "Datasheets/canmvk230/kendryte/zh/example/images/network/image-20240722151843380.png",
+    "Datasheets/canmvk230/kendryte/zh/example/images/network/image-20240722151213338.png",
+    "Datasheets/canmvk230/kendryte/zh/userguide/boards/index.md",
+    "Datasheets/canmvk230/kendryte/zh/userguide/boards/canmv_k230d.md",
+    "Datasheets/canmvk230/kendryte/zh/userguide/boards/canmv_k230.md",
+    "Datasheets/canmvk230/kendryte/zh/example/xiaozhi/xiaozhi.md",
+    "Datasheets/canmvk230/kendryte/zh/example/xiaozhi/index.md",
+    "Datasheets/canmvk230/kendryte/zh/example/peripheral/wdt.md",
+    "Datasheets/canmvk230/kendryte/zh/example/peripheral/usb_hid.md",
+    "Datasheets/canmvk230/kendryte/zh/example/peripheral/uart_periodic_tx.md",
+    "Datasheets/canmvk230/kendryte/zh/example/peripheral/uart.md",
+    "Datasheets/canmvk230/kendryte/zh/example/peripheral/touch.md",
+    "Datasheets/canmvk230/kendryte/zh/example/peripheral/timer.md",
+    "Datasheets/canmvk230/kendryte/zh/example/peripheral/spi.md",
+    "Datasheets/canmvk230/kendryte/zh/example/peripheral/sha256.md",
+    "Datasheets/canmvk230/kendryte/zh/example/peripheral/rtc.md",
+    "Datasheets/canmvk230/kendryte/zh/example/peripheral/rotary_encoder.md",
+    "Datasheets/canmvk230/kendryte/zh/example/peripheral/pwm.md",
+    "Datasheets/canmvk230/kendryte/zh/example/peripheral/pin.md",
+    "Datasheets/canmvk230/kendryte/zh/example/network/modules",
+    "Datasheets/canmvk230/kendryte/zh/example/images/network",
+    "Datasheets/canmvk230/kendryte/zh/example/images/ai_demo",
+    "Datasheets/canmvk230/kendryte/zh/userguide/images",
+    "Datasheets/canmvk230/kendryte/zh/userguide/boards",
+    "Datasheets/canmvk230/kendryte/zh/example/xiaozhi",
+    "Datasheets/canmvk230/kendryte/zh/example/peripheral",
+    "Datasheets/canmvk230/kendryte/zh/example/omv",
+    "Datasheets/canmvk230/kendryte/zh/example/network"
+  ]
+}

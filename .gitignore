@@ -1,0 +1,2 @@
+# 插件二进制文件包含第三方内置凭据且体积大，不纳入 Git 同步
+.obsidian/plugins/remotely-save/

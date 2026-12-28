@@ -1,0 +1,21 @@
+{
+  "settings": {
+    "port": 27123,
+    "listenAddress": "127.0.0.1",
+    "authToken": "67ddbc71108eae824241cd48fa2531ac",
+    "requireAuth": true,
+    "blacklist": "Secret/\n#secret",
+    "enableInstructions": true,
+    "customInstructions": "",
+    "includeVaultStructure": true,
+    "enablePrompts": true,
+    "enableMarkdownGuide": true,
+    "enableCanvasGuide": true,
+    "enableBasesGuide": true,
+    "enableResources": true,
+    "enableResourceSubscriptions": true,
+    "maxResourcesListed": 500,
+    "enableSmartAnnotations": true
+  },
+  "toolStats": {}
+}
