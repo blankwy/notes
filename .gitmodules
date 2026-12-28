@@ -1,0 +1,4 @@
+[submodule "Datasheets/canmvk230/kendryte"]
+    path = Datasheets/canmvk230/kendryte
+    url = https://github.com/kendryte/k230_canmv_docs.git
+
